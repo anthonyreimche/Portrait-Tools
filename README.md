@@ -10,6 +10,8 @@ Each face on the photo has points that mark its features, and its own sliders. T
 2. With several faces, pick one by its number. They are numbered from the left of the photo.
 3. Move the sliders.
 
+![The sliders for the eyes, mouth, nose and face, all at 0.](media/panel.webp)
+
 **Edit Points** shows the points on the photo. Drag a point to reshape a feature, a line to move the whole eye, nose, mouth or face, and the ring to fit it to the iris. Zoom in, and the smaller features show their points too. **Delete** takes the chosen face off, and **Esc** puts the points away.
 
 If a face isn't found, click **Edit Points** (**Place by Hand** on a photo with no faces yet) and draw a box round it, from the forehead to the chin.
