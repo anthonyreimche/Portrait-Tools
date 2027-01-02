@@ -3,6 +3,7 @@
   "name": "Portrait Tools",
   "version": "1.0.0",
   "description": "Brighten eyes, whiten teeth and reshape a face by its own eyes, nose, mouth and outline. Points on each face show where everything is: found for you on this computer, or placed by hand. Each face has its own sliders, and nothing outside the feature you change is touched.",
+  "icon": "https://cdn.jsdelivr.net/gh/anthonyreimche/Portrait-Tools@main/media/icon.jpg",
   "author": "Anthony Reimche",
   "main": "dist/index.js",
   "license": "GPL-3.0-or-later",
