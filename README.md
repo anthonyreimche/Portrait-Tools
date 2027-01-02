@@ -10,7 +10,7 @@ Each face on the photo has points that mark its features, and its own sliders. T
 2. With several faces, pick one by its number. They are numbered from the left of the photo.
 3. Move the sliders.
 
-![The sliders for the eyes, mouth, nose and face, all at 0.](media/panel.webp)
+![Find Faces marks the face in a portrait with points, the view moves in on the eyes, and Irises and Whites make them a little brighter.](media/clip-eyes.webp)
 
 **Edit Points** shows the points on the photo. Drag a point to reshape a feature, a line to move the whole eye, nose, mouth or face, and the ring to fit it to the iris. Zoom in, and the smaller features show their points too. **Delete** takes the chosen face off, and **Esc** puts the points away.
 
